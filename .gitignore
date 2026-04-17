@@ -1,0 +1,21 @@
+# Jupyter Notebook hidden checkpoints
+.ipynb_checkpoints/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Power BI temporary and local files
+*.tmp
+*.zip
+*.pbiviz.json
+
+# MS Office temporary files (prevents "owner" files like ~$Data.xlsx)
+~$*
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Environment variables (Sensitive Data!)
+.env
